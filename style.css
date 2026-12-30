@@ -1,0 +1,187 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #152238;
+    line-height: 1.7;
+}
+
+header {
+    background: #0b1729;
+    color: white;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d9b77c;
+}
+
+.hero {
+    background: #0b1729;
+    color: white;
+    text-align: center;
+    padding: 100px 25px;
+    max-width: none;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 72px);
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #d9b77c;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: #d9b77c;
+    color: #0b1729;
+    padding: 12px 24px;
+    margin: 10px 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #efcf96;
+}
+
+.outline {
+    background: transparent;
+    border: 2px solid #d9b77c;
+    color: white;
+}
+
+.outline:hover {
+    color: #0b1729;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #dfe5ec;
+    transition: transform 0.2s;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+}
+
+.project h3 {
+    margin-bottom: 12px;
+}
+
+.project span {
+    color: #52677e;
+    font-size: 14px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #e1e8f0;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+#experience h3 {
+    margin-top: 20px;
+}
+
+#contact {
+    text-align: center;
+}
+
+footer {
+    background: #0b1729;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    section {
+        padding: 40px 20px;
+    }
+}
